@@ -5,7 +5,7 @@
 I'm a developer who enjoys understanding how things work and turning ideas into software.
 
 - 🔭 Previously focused on Android development with Kotlin.
-- 🌱 Currently learning Go, data structures, and algorithms.
+- 🌱 Currently learning Go, Docker, data structures, and algorithms.
 - 🧠 Interested in problem-solving, software design, and building things that are useful.
 - 💬 Always happy to discuss Kotlin, Android, or programming in general.
 
